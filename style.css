@@ -1071,6 +1071,23 @@ header.scrolled {
   box-shadow: var(--shadow-lg);
 }
 
+.project-card-featured {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  align-items: stretch;
+}
+
+.project-card-featured .project-img-wrapper {
+  width: 44%;
+  height: auto;
+  min-height: 280px;
+  flex-shrink: 0;
+}
+
+.project-card-featured .project-content {
+  width: 56%;
+}
+
 .project-img-wrapper {
   position: relative;
   width: 100%;
